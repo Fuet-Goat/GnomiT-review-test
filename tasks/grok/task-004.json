@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "repository": "Fuet-Goat/GnomiT-review-test",
+  "task_id": "task-004",
+  "bot": "grok",
+  "status": "APPROVED",
+  "branch": "codex/grok/task-004",
+  "allowed_write_roots": [
+    "sandbox/grok/task-004/art/locomotion/",
+    "sandbox/grok/task-004/source/locomotion/",
+    "sandbox/grok/task-004/game/",
+    "sandbox/grok/task-004/preview/walking/",
+    "sandbox/grok/task-004/outputs/walking/",
+    "sandbox/grok/task-004/docs/",
+    "discussions/grok/task-004/",
+    "sandbox/grok/task-004/art/environment/",
+    "sandbox/grok/task-004/source/environment/",
+    "sandbox/grok/task-004/preview/environment/",
+    "sandbox/grok/task-004/outputs/environment/"
+  ],
+  "baseline_manifest_sha256": "78607be62847305875b60a0b9697d477c7decd3fc8671cf304f3ccda014ac1e7",
+  "authorization": {
+    "issued_by": "Fuet-Goat",
+    "approved_at": "2026-11-29T18:53:17Z",
+    "human_request": "Одобрявам брифа за Grok по Task004 R2, вариант B. Подготви owner PR само за tasks/grok/task-004.json. Без сливане в main, активиране или реализация. Движението на средата остава след приемане на походката по точните SHA-256."
+  },
+  "proposal_only": false,
+  "objective": "On a separately named copy of the accepted Blender gnome master, author Variant B locomotion leg rig/skinning and genuine walk/start/stop/turn/idle transitions, verify it on the existing isolated Godot route at432x960, then conditionally add restrained environment motion only after the walking gate is evidenced and accepted. Preserve all original locked assets and the current game.",
+  "selected_approach": {
+    "primary": "B — Blender-authored extended locomotion rig on a separate complete native copy; export a separately named complete mesh+skin+extended-skeleton+animation GLB.",
+    "candidate_native": "sandbox/grok/task-004/art/locomotion/GNOME_TASK004_LOCOMOTION_B.blend",
+    "candidate_export": "sandbox/grok/task-004/art/locomotion/gnome_task004_locomotion_b.glb",
+    "A_fallback": "Optional isolated diagnostic runtime rigid-rebind experiment only, with written diagnostic reason and distinct outputs. A is not the primary implementation, is not required before B and cannot satisfy the B walking gate or silently replace B.",
+    "animation_only_warning": "Do not assume clips exported for an extended leg skeleton will work on the original ten-joint locked GLB. Deliver the full derivative rig/export; any animation-only companion needs demonstrated matching skeleton/bind compatibility."
+  },
+  "execution_profile": {
+    "model": null,
+    "effort": null,
+    "status": "NOT_SPECIFIED_BY_OWNER; no invented model or effort requirement"
+  },
+  "input_main_commit": "dabe1793398d9ceb6afcb0b459ba91e8687c6ac6",
+  "source_inputs": {
+    "latest_handoff_commit": "1cd8b292b510936748fc76a18b994dde6385fcef",
+    "real_map_context_commit": "74d7959ca4adb796549e4b4e02bb30c250018a07",
+    "real_map_source_commit": "324448e1f4aaeceb0c03f283744b1e7d5ed21574",
+    "grok_task003_commit": "d9c56e3a4ce49e5560ab808cf9c9a706b3937d05",
+    "grok_task003_PR": "https://github.com/Fuet-Goat/GnomiT-review-test/pull/9",
+    "real_map_archive": {
+      "url": "https://github.com/Fuet-Goat/GnomiT-review-test/releases/download/gnome-r3-visual-review-2026-10-22/GNOMIT_REAL_MAP_INTEGRATION_R1_2026-10-23.zip",
+      "bytes": 76144710,
+      "sha256": "9ec51b98900ba292b33a937b905ea70a273c7e75d9a1b80fd4aa0cf183d03e54",
+      "native_member": "native/GNOME_R3_ACCEPTED.blend",
+      "glb_member": "godot/assets/gnome_r3.glb"
+    },
+    "phase_A_originals": [
+      {
+        "name": "MOTION_ARCHITECTURE_BG.md",
+        "local_source": "C:\\Users\\fruch\\Downloads\\MOTION_ARCHITECTURE_BG.md",
+        "bytes": 13803,
+        "sha256": "0a45e353ca5a9783d3face69383fbddf8147018977b960edeb1d6adb59591dfb",
+        "observed": "Full original UTF8 text read; authorship is attributed to Grok by document, not independently signed",
+        "Git_publication_commit": "NOT_FOUND in main/PR9; exact local bytes are the checked originals"
+      },
+      {
+        "name": "GRANT_REQUEST_TASK004.md",
+        "local_source": "C:\\Users\\fruch\\Downloads\\GRANT_REQUEST_TASK004.md",
+        "bytes": 2693,
+        "sha256": "9d96869dd0dd9980113ab684c8d70e84ad1a2f55e6c6f7b90565b3848dbefe52",
+        "observed": "Full original UTF8 text read; authorship is attributed to Grok by document, not independently signed",
+        "Git_publication_commit": "NOT_FOUND in main/PR9; exact local bytes are the checked originals"
+      }
+    ],
+    "protected_originals": [
+      {
+        "label": "Accepted native master",
+        "local_path": "C:\\Users\\fruch\\Documents\\Codex\\GnomiT_Playtests\\Gnome_Map_Integration_R1_2026-10-23\\native\\GNOME_R3_ACCEPTED.blend",
+        "sha256": "0335bcc275bfbc8e3b7d3ea43bde2fad6c8ece5281a750007290ef154ac8bffc",
+        "bytes": 11222642,
+        "protection": "Original bytes remain read-only; only separately named task004 derivatives can be authored after activation"
+      },
+      {
+        "label": "Accepted GLB",
+        "local_path": "C:\\Users\\fruch\\Documents\\Codex\\GnomiT_Playtests\\Gnome_Map_Integration_R1_2026-10-23\\godot\\assets\\gnome_r3.glb",
+        "sha256": "3b72702cb1c995d2553dddd4895a1e2327be14d5a22cc38a60a88603d47c529f",
+        "bytes": 29222684,
+        "protection": "Original bytes remain read-only; only separately named task004 derivatives can be authored after activation"
+      },
+      {
+        "label": "Accepted studio LightingR1B source",
+        "local_path": "C:\\Users\\fruch\\Documents\\Codex\\GnomiT_Playtests\\Gnome_Godot_Lighting_R1_2026-10-23\\godot\\lighting.gd",
+        "sha256": "9a3cd1761657271279837e0bca718f8f955c85b49021fbbbf2213f12aa0c97bd",
+        "bytes": 1530,
+        "protection": "Original bytes remain read-only; only separately named task004 derivatives can be authored after activation"
+      },
+      {
+        "label": "Current playable selector",
+        "local_path": "C:\\Users\\fruch\\Documents\\Codex\\GnomiT_Playtests\\CURRENT_GNOMIT.json",
+        "sha256": "e1f2f766c10d2b80267893e86ded85f42f6941266f7500c8658a06a9bf9474b3",
+        "bytes": 1385,
+        "protection": "Original bytes remain read-only; only separately named task004 derivatives can be authored after activation"
+      }
+    ],
+    "verification_scope": "Original documents, baseline bytes, asset hashes and public PR/main metadata checked for this proposal. PhaseA joint/weight/animation claims were read, not re-executed or independently re-measured. Accepted native master was hashed, not opened in Blender during proposal preparation."
+  },
+  "activation_requirements": [
+    "The source Task004 R2 proposal was pending and conferred no implementation or Git authority. The owner must explicitly approve that exact proposal before registration.",
+    "After explicit human approval, the owner workflow may register only tasks/grok/task-004.json on codex/owner/approve-grok-task-004. Registration sets status APPROVED and proposal_only false and records the actual issued_by, approved_at and human_request. Merge and activation on main require separate explicit owner authorization.",
+    "Grok must read the actual APPROVED grant from main before creating/using its task004 branch, copying/rigging assets, executing Blender/Godot, or committing/pushing. Missing/PENDING/REVOKED grant means stop."
+  ],
+  "copy_animation_permission": [
+    "Inspect and make a separately named copy of the actual accepted native master after activation; add necessary thigh/shin/foot and optional toe/IK/deform helper bones and required lower-body skinning only on that copy.",
+    "Preserve the accepted rest-shape coordinates/topology, proportions, M2 materials/textures and upper-body/sleeve rig. Change lower-body weights and, only where necessary to prevent walking intersections, local lower coat-hem weights; record exact affected vertices/groups. Do not auto-reweight the whole character.",
+    "Do not reparent or change the rest transforms of the existing ten original bones merely to fit a new rig. Any technically necessary exception must be surfaced for owner decision, not silently performed.",
+    "Create new in-place locomotion actions and transitions. Original greeting action channels/key values/timing on original bones remain unedited. Reset/blend new leg channels to a neutral stance for the greeting through a separate locomotion layer/action.",
+    "The derivative rig/GLB necessarily has a new identity and hash; never call it byte-identical to the original. Original native/GLB/greeting/studioLightingR1B remain exact protected predecessor bytes."
+  ],
+  "artistic_autonomy": "After activation, choose technically necessary leg/helper-bone count, targeted skinning, expressive but restrained walking poses, cadence, easing and secondary lantern/body motion inside the copy. No repeated approval for each keyframe. Do not redesign the accepted gnome or switch the main implementation to A.",
+  "stage_gate_policy": {
+    "walking_roots": [
+      "sandbox/grok/task-004/art/locomotion/",
+      "sandbox/grok/task-004/source/locomotion/",
+      "sandbox/grok/task-004/game/",
+      "sandbox/grok/task-004/preview/walking/",
+      "sandbox/grok/task-004/outputs/walking/",
+      "sandbox/grok/task-004/docs/",
+      "discussions/grok/task-004/"
+    ],
+    "environment_roots_conditionally_authorized": [
+      "sandbox/grok/task-004/art/environment/",
+      "sandbox/grok/task-004/source/environment/",
+      "sandbox/grok/task-004/preview/environment/",
+      "sandbox/grok/task-004/outputs/environment/"
+    ],
+    "walking_gate": "Technical source/export/contact/regression evidence plus explicit human walking acceptance tied to the exact derivative hashes. Automated tests alone cannot unlock ambience.",
+    "environment_unlock": "If this complete staged proposal is explicitly approved and activated, environment work is conditionally authorized by that same grant only after the accepted walking gate is recorded in docs/WALKING_GATE.json. No self-edit of the grant is permitted or needed to advance; until then no environment-motion edits or captures.",
+    "shared_preview_restriction": "Before walking acceptance, game/ may implement only locomotion testing; no environment animation systems are enabled there. After acceptance, add ambience only as a separately toggled layer.",
+    "gate_record_required_fields": [
+      "candidate_native_sha256",
+      "candidate_glb_sha256",
+      "input_route_camera_hashes",
+      "test_evidence_paths_and_hashes",
+      "predeclared_measurement_tolerances",
+      "actual_results_and_limitations",
+      "human_walking_acceptance_record",
+      "acceptance_date_with_timezone"
+    ],
+    "scope_checker_limit": "The existing trusted checker validates branch/status/baseline/path boundaries, not stage semantics, animation quality or format lists. Stage policy must be audited explicitly; these custom fields are not filesystem ACLs or automatic technical enforcement."
+  },
+  "allowed_tests": [
+    "AFTER active main grant only: decode/read/hash pinned packages; inspect the real native source on its isolated copy; verify predecessor lock hashes before and after work.",
+    "Build the derivative B leg rig/skinning/actions in Blender, reopen the saved native, export the full new GLB, inspect skeleton/binds/weights/rest/greeting preservation and actual animation curves.",
+    "Run only the task004 Godot4.7.2 isolated project,432x960 original framing/scale and declared closeups, current route geometry/anchors/arrival semantics. Keep route translation authoritative and avoid duplicate animation root motion.",
+    "Demonstrate idle/start/steadywalk/stop/idle/restart, left/right turns and reversal, endpoints, repeated transitions, route-height variation, greeting interruption/resume, focus-loss/reduced-motion restoration and deterministic replay.",
+    "Predeclare stance intervals, sole contact sample method, slide/penetration/float/foot-angle/cadence tolerances before first test. Measure actual sole/mesh contact, not just fixed boot-node transforms. Report map-space and projected-pixel results at original scale.",
+    "Keep actual route/controller/timing baseline unchanged. Animation is synchronized to measured distance and speed. Explicit preview-only speed sweeps may diagnose cadence/stride compatibility, but never silently redefine route speed, Play/arrival gating or navigation behavior. A changed final travel-speed recommendation requires a separate owner decision before any adoption.",
+    "If current route lacks a needed slope case, report missing coverage; use a clearly labelled isolated diagnostic surface without editing the actual route/anchors/colliders.",
+    "Record real Godot frames/video without microphone or unrelated screen capture. Desktop FPS/frame-time profiling is optional labelled diagnostic evidence, not Android validation; no optimisation work is authorized.",
+    "Only after the walking gate: test subtle environment motion, anchored roots/contact, route clearance, reducedmotion/staticrest, full-stop restoration, bounds/culling and repeated switching with locomotion held constant.",
+    "Only after activated grant: verify changed-file scope, commit/push own task004 files on codex/grok/task-004, read back final bytes/SHA256, and open a separate Draft PR if write access is available. Do not alter PR9 or merge anything."
+  ],
+  "walking_acceptance_criteria": [
+    "True visibly articulated legs/feet, authored contact/down/passing/up poses and start/stop/turn/idle transitions; no upper-body bob masking rigid sliding feet.",
+    "Stable stance-foot world contact across authored route-height changes, no visible skating/penetration/floating, plausible foot orientation, and no new coat/leg/sleeve intersections at normal432x960 and declared closeups.",
+    "Stride/cadence matches actual distance, frame-rate-independent phase, no doubletranslation, route endpoints/anchors/direction/arrival semantics preserved.",
+    "No pops on repeated start/stop/turn/greeting transitions; original six-second greeting preserved and leg state settles appropriately; focus loss and reducedmotion do not leave residual poses.",
+    "All measurements carry method/samples/tolerances/actualresults; unknown cases remain UNKNOWN/NOT_TESTED rather than PASS.",
+    "Original locked bytes stay identical; derivative rest-shape/materials/upperbody/sleeve preserve the accepted identity.",
+    "Submit actual Blender/Godot evidence for explicit human walking acceptance. Do not claim artistic acceptance independently."
+  ],
+  "environment_animation_permission": [
+    "AFTER accepted walking gate only: on separate task004 environment copies, add restrained local tree/branch/leaf, rooted grass/flower and suitable lantern/prop motion. No whole-background shaking.",
+    "Default walking/environment baseline is the existing Codex v014 route/map. Grok task003 assets may be read or copied as explicitly labelled alternative references, not adopted into PR9/current campaign. Pin the selected environment and do not mix v014 with unintegrated H2/I2 or styleproof candidates without recording the distinction.",
+    "No environment redesign, layout/route/anchor/UI changes. Minimal mesh separation/pivots/weights/masks needed solely for animation are allowed on the copy while preserving rest-world geometry, material identity and scene composition.",
+    "Keep foliage roots and prop attachments anchored, motion clear of route/markers, no distracting full-scene oscillation or strong flashing. Reducedmotion removes ambient secondary motion and restores the exact static rest.",
+    "Local environment-lantern emissive/light response may be animated subtly on the copy; accepted studio LightingR1B and all original materials remain untouched. Keep the first ambience test separate from locomotion changes."
+  ],
+  "allowed_artifact_formats": [
+    ".blend",
+    ".glb",
+    ".gltf",
+    ".bin",
+    ".py",
+    ".gd",
+    ".gdshader",
+    ".tscn",
+    ".tres",
+    ".godot",
+    ".uid",
+    ".import",
+    ".mp4",
+    ".webm",
+    ".gif",
+    ".png",
+    ".jpg",
+    ".webp",
+    ".json",
+    ".md",
+    ".txt",
+    ".zip"
+  ],
+  "runtime_isolation": {
+    "user_directory": "GnomiT-review-test/grok/task-004",
+    "imports_cache": "Local sandbox/grok/task-004/game/.godot only; never commit caches",
+    "progress": "In-memory stub/no personal campaign saves; do not load/persist user progress",
+    "current_playable": "Never replace its project, launcher, selector, native assets or source"
+  },
+  "required_deliverables": [
+    "Separately named complete derivative Blender master and full locomotion GLB, actual used generators/settings/textures and editable actions/rig.",
+    "Isolated Godot project and exact import/export configuration;432x960 baseline/candidate views, real walk/startstopturn/greeting clips, contact closeups and route coverage evidence.",
+    "WALKING_GATE.json with exact candidate/input hashes, predeclared tolerances, actual results and explicit human acceptance. Later environment layer evidence must be separately identified and gated.",
+    "REPORT and HANDOFF_BG: observed inputs, exact work, tests really performed, decisions, remaining issues and precise integration instructions; no implied campaign acceptance.",
+    "ASSET_REGISTER plus ASSET_METADATA: every model/texture/animation/generator/config dependency, identity/version/parent, coordinates/units/scale/pivots, bone hierarchy/bind data, clip names/duration/FPS/loop/stride and channels.",
+    "PROVENANCE and RIGHTS_AND_RELEASE_AUDIT: per-asset source URL/path/author, human/AI/tool involvement, tool/model/version where known, actual licence/usage restrictions/attribution, redistribution evidence and unresolved rights. Unknown rights stay explicit and block release-readiness; do not publicly redistribute assets lacking confirmed redistribution permission.",
+    "REBUILD with complete real dependencies/versions/settings/seeds/commands/inputhashes, export/import steps and stated reproducibility limits; identify unavailable tools rather than inventing execution.",
+    "Append-only CHANGELOG, exact predecessor links and all preserved candidate revisions; TEST_RESULTS and KNOWN_LIMITATIONS including ANDROID_NOT_TESTED where applicable.",
+    "MANIFEST with exact bytes/SHA256 for all delivered files plus a complete review ZIP. After authorized push, verify remote bytes from exact commit and retain a readback receipt. A local-only result is labelled local.",
+    "Separate task004 Draft PR only if the activated grant authorizes it and GitHub write is available; otherwise actual ZIP/patch/report with truthful status. No merge or release."
+  ],
+  "forbidden_actions": [
+    "Grok implementation, asset copying/rigging/export/runtime experiments, creation of its task004 branch, and commit/push/PR delivery before the owner explicitly approves and task004 is actually APPROVED on main. This does not prohibit a separately and explicitly authorized owner registration/activation workflow needed to create that active grant; Grok itself is never authorized to activate or edit grants.",
+    "Editing original accepted R4/M2/RigR3/greeting/native/GLB/studioLightingR1B, or replacing them with the derivative.",
+    "Task003 branch/folder or PR9 changes; baseline/other-bot/private GnomiT/Cradle edits; current playable/campaign/launcher/selector changes.",
+    "Changing match3 powers/rules/levels/goals/rewards/save/progression/audio/UI or route geometry/anchors/interaction semantics. Any preview-only diagnostic speed override must never leak into current navigation.",
+    "Environment animation work before the documented accepted walking gate; declaring a self-scored technicalPASS sufficient for that gate.",
+    "Replacing primary B with diagnostic A, inventing native-source contents, or treating unmatched animation-only skeletons as compatible.",
+    "Unapproved gnome/environment modelling/material redesign, Android optimisation, campaign integration, engine migration or scope expansion.",
+    "Self-editing grants/tasks/.github/rootpolicy/settings/credentials/permissions; merge/force-push/release/auto-merge.",
+    "Purchases, paid services or new/machine-wide installations. Use available tools or report the missing capability.",
+    "Committing .godot caches, personal saves, credentials, unrelated captures or material without redistribution authority.",
+    "Claiming unperformed Blender/Godot/Android/human/rights verification or treating technical checks as artistic acceptance."
+  ],
+  "notes": "This grant registers Task004 R2 with Variant B as primary. The original Grok A-first recommendation is superseded. Own-branch delivery and conditional environment work follow the stated gates. PR9 and the current game are protected."
+}
